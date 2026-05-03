@@ -1,0 +1,15 @@
+node_modules/
+.pnpm-store/
+
+*.log
+server.out.log
+server.err.log
+
+.env
+.env.*
+!.env.example
+
+dist/
+coverage/
+.DS_Store
+Thumbs.db
